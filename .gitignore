@@ -1,0 +1,32 @@
+# Secrets — never commit real keys
+.env
+.env.local
+
+# Vector store (rebuilt on startup)
+.chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HuggingFace model cache (large, re-downloaded automatically)
+# Uncomment to exclude from repo if needed:
+# .cache/
